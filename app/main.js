@@ -15,3 +15,6 @@ rl.on("line",(command)=>{
  rl.prompt();
 })
 
+if (command === "exit") {
+  rl.close();
+}
