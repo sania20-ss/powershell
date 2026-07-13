@@ -11,10 +11,11 @@ rl.prompt();
 
 // command  not  found 
 rl.on("line",(command)=>{
+  if (command === "exit") {
+   rl.close();
+}
  console.log (`${command}: command not found`);
  rl.prompt();
 })
 
-if (command === "exit") {
-  rl.close();
-}
+
