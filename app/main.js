@@ -12,7 +12,7 @@ rl.prompt();
 // command  not  found 
 rl.on("line",(command)=>{
   if (command ==  "echo") {
-     console.log (`${command}: rl.output`);
+     console.log (rl.input);
      return ;
   }
 
