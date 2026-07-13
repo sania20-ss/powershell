@@ -11,17 +11,20 @@ rl.prompt();
 
 // command  not  found 
 rl.on("line",(command)=>{
-  if (command ==  "echo") {
-     console.log (rl.input);
-     return ;
+  if (command.startsWith ("echo ")) {
+     console.log (command.slice(5));
+    
   }
 
-  if (command === "exit") {
+  else if (command === "exit") {
    rl.close();
    return ;
  }
- console.log (`${command}: command not found`);
- rl.prompt();
+ else {
+   console.log (`${command}: command not found`);
+   rl.prompt();
+ }
+
 })
 
 
