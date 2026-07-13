@@ -13,6 +13,7 @@ rl.prompt();
 rl.on("line",(command)=>{
   if (command ==  "echo") {
      console.log (`${command}: rl.output`);
+     return ;
   }
 
   if (command === "exit") {
