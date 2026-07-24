@@ -9,8 +9,12 @@ const rl = readline.createInterface({
 // TODO: Uncomment the code below to pass the first stage
 rl.prompt();
 
+
+
 // command  not  found 
 rl.on("line",(command)=>{
+    
+  
   if (command.startsWith ("echo ")) {
      console.log (command.slice(5));
     
@@ -27,5 +31,4 @@ rl.on("line",(command)=>{
  rl.prompt();
 
 })
-
-
+ 
